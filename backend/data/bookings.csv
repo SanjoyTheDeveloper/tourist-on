@@ -1,0 +1,7 @@
+bookingId,packageId,packageTitle,customerName,email,phone,travelDate,guests,status,createdAt
+BK-1001,PKG-001,"Maldives Luxury Escape","Sarah Jenkins","sarah.j@example.com","+1 555-234-5678","2026-12-15",2,"Confirmed","2026-11-20T14:30:00"
+BK-1002,PKG-007,"Cox's Bazar Longest Sea Beach","Tanvir Ahmed","tanvir@example.com","+880 1712-345678","2026-12-24",4,"Confirmed","2026-11-22T10:15:00"
+BK-1003,PKG-001,Maldives Luxury Escape,Alice Cooper,alice@example.com,+1 555-4321,2026-12-20,2,Confirmed,2026-11-23T19:36:19
+BK-1004,PKG-001,Maldives Luxury Escape,Sanjoy Bhowmick,sanjoy1vhowmick1@gmail.com,+8801309776400,2026-11-26,2,Confirmed,2026-11-23T19:47:30
+BK-1005,PKG-001,Maldives Luxury Escape,Sanjoy Bhowmick,sanjoy1vhowmick1@gmail.com,+8801309776400,2026-11-26,2,Confirmed,2026-11-26T00:43:04
+BK-1006,PKG-002,Enchanting Turkey & Cappadocia,Sanjoy,sanjoy1vhowmick1@gmail.com,+8801309776400,2026-11-26,2,Confirmed,2026-11-26T00:43:15

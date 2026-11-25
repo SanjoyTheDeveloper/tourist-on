@@ -1,0 +1,10 @@
+# Dependencies & build artifacts
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+backend/target/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

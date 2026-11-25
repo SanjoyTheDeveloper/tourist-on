@@ -1,0 +1,13 @@
+id,title,category,duration,price,rating,location,imageUrl
+PKG-001,"Maldives Luxury Escape","International","4N / 5D",75000.00,4.9,"Maldives","https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80"
+PKG-002,"Enchanting Turkey & Cappadocia","International","6N / 7D",65000.00,4.8,"Turkey","https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=80"
+PKG-003,"Paris Romance & Swiss Alps","International","7N / 8D",85000.00,4.9,"Europe","https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80"
+PKG-004,"Glorious Greece & Santorini Island","International","5N / 6D",70000.00,4.8,"Greece","https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80"
+PKG-005,"Dubai Dazzle & Desert Safari","International","4N / 5D",55000.00,4.7,"Dubai","https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80"
+PKG-006,"Thailand Tropical Beach Paradise","International","5N / 6D",42000.00,4.7,"Thailand","https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80"
+PKG-007,"Cox's Bazar Longest Sea Beach","Domestic","3N / 4D",12000.00,4.8,"Cox's Bazar","https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+PKG-008,"Sajek Valley Cloud Kingdom","Domestic","2N / 3D",9500.00,4.9,"Sajek Valley","https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+PKG-009,"Tea Gardens & Waterfalls of Sylhet","Domestic","3N / 4D",11000.00,4.7,"Sylhet","https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=800&q=80"
+PKG-010,"Saint Martin Coral Island Getaway","Domestic","3N / 4D",14500.00,4.9,"Saint Martin","https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=800&q=80"
+PKG-011,Santorini Sunset Cruise,International,3N / 4D,62000.00,4.9,Greece,https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80
+PKG-012,cox's bazar tour,Domestic,5N / 6D,45000.00,4.8,cox's bazar,/api/uploads/fea2c153-86c.jpg
