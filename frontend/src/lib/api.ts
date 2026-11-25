@@ -32,6 +32,7 @@ async function request<T>(endpoint: string, options: RequestInit = {}): Promise<
   try {
     const res = await fetch(`${DIRECT_URL}${endpoint}`, {
       cache: 'no-store',
+      signal: options.signal || AbortSignal.timeout(4000),
       ...options,
       headers
     });

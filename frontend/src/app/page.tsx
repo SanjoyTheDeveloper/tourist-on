@@ -36,21 +36,27 @@ export default function HomePage() {
     setTimeout(() => setToast(null), 4500);
   };
 
-  const fetchPackages = async (cat?: string, search?: string) => {
-    setLoading(true);
+  const sortPackages = (data: TourPackage[]) => {
+    return [...data].sort((a, b) => {
+      const numA = parseInt(a.id.replace(/\D/g, ''), 10) || 0;
+      const numB = parseInt(b.id.replace(/\D/g, ''), 10) || 0;
+      const isNewA = numA > 10 ? 1 : 0;
+      const isNewB = numB > 10 ? 1 : 0;
+      if (isNewA !== isNewB) return isNewB - isNewA;
+      if (isNewA === 1) return numB - numA;
+      return numA - numB;
+    });
+  };
+
+  const fetchPackages = async (cat?: string, search?: string, silent = false) => {
+    if (!silent) setLoading(true);
     try {
       const data = await api.getPackages(cat, search);
-      // Show newly added packages (e.g. from Admin) first while keeping seeded order intuitive
-      const sorted = [...data].sort((a, b) => {
-        const numA = parseInt(a.id.replace(/\D/g, ''), 10) || 0;
-        const numB = parseInt(b.id.replace(/\D/g, ''), 10) || 0;
-        const isNewA = numA > 10 ? 1 : 0;
-        const isNewB = numB > 10 ? 1 : 0;
-        if (isNewA !== isNewB) return isNewB - isNewA;
-        if (isNewA === 1) return numB - numA;
-        return numA - numB;
-      });
+      const sorted = sortPackages(data);
       setPackages(sorted);
+      if ((!cat || cat === 'All') && !search && typeof window !== 'undefined') {
+        sessionStorage.setItem('lw_packages_cache', JSON.stringify(sorted));
+      }
     } catch (err) {
       console.warn('Could not fetch packages from API:', err);
     } finally {
@@ -59,6 +65,17 @@ export default function HomePage() {
   };
 
   useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const cached = sessionStorage.getItem('lw_packages_cache');
+      if (cached) {
+        try {
+          setPackages(JSON.parse(cached));
+          setLoading(false);
+          fetchPackages(category, destination, true);
+          return;
+        } catch {}
+      }
+    }
     fetchPackages(category, destination);
   }, []);
 

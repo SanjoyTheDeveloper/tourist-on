@@ -59,7 +59,7 @@ export default function CallbackSection({
         <div
           className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex flex-col items-center justify-center text-center p-8 sm:p-12 shadow-xl bg-cover bg-center"
           style={{
-            backgroundImage: `linear-gradient(to bottom, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.55) 100%), url('https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=1600&q=85')`
+            backgroundImage: `linear-gradient(to bottom, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.55) 100%), url('https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=1200&q=75')`
           }}
         >
           <div className="relative z-10 max-w-xl">
