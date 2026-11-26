@@ -48,15 +48,11 @@ export default function HomePage() {
     });
   };
 
-  const fetchPackages = async (cat?: string, search?: string, silent = false) => {
-    if (!silent) setLoading(true);
+  const fetchPackages = async (cat?: string, search?: string) => {
+    setLoading(true);
     try {
       const data = await api.getPackages(cat, search);
-      const sorted = sortPackages(data);
-      setPackages(sorted);
-      if ((!cat || cat === 'All') && !search && typeof window !== 'undefined') {
-        sessionStorage.setItem('lw_packages_cache', JSON.stringify(sorted));
-      }
+      setPackages(sortPackages(data));
     } catch (err) {
       console.warn('Could not fetch packages from API:', err);
     } finally {
@@ -65,17 +61,6 @@ export default function HomePage() {
   };
 
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      const cached = sessionStorage.getItem('lw_packages_cache');
-      if (cached) {
-        try {
-          setPackages(JSON.parse(cached));
-          setLoading(false);
-          fetchPackages(category, destination, true);
-          return;
-        } catch {}
-      }
-    }
     fetchPackages(category, destination);
   }, []);
 
